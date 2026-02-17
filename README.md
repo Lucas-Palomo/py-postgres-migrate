@@ -4,10 +4,10 @@
 
 ## Install
 
-To install **_pgMigrationManager_** run the following command
+To install **_py-postgres-migrate_** run the following command
 
 ```bash
-pip3 install git+https://github.com/Lucas-Palomo/pgMigrationMgr 
+pip3 install git+https://github.com/Lucas-Palomo/py-postgres-migrate
 ```
 
 ## About
@@ -42,7 +42,7 @@ Migrations folder content:
 * 002.drop_table2.down.sql
 
 ```python
-from pgMigrationMgr import MigrationMgr
+from py_postgres_migrate import MigrationMgr
 
 pg_connection = # Your postgres connection
 migrations_path = # Your migrations path | Default is the project folder ./migrations
@@ -73,7 +73,7 @@ Migrations folder content:
 * 001.drop_tables.down.sql
 
 ```python
-from pgMigrationMgr import MigrationMgr
+from py_postgres_migrate import MigrationMgr
 
 pg_connection = # Your postgres connection
 migrations_path = # Your migrations path | Default is the project folder ./migrations
@@ -107,7 +107,7 @@ Migrations folder content:
    * 001.drop_view.down.sql
 
 ```python
-from pgMigrationMgr import MigrationMgr
+from py_postgres_migrate import MigrationMgr
 
 pg_connection = # Your postgres connection
 migrations_path = # Your migrations path | Default is the project folder ./migrations
@@ -148,7 +148,7 @@ Migrations folder content:
    * 001.drop_table2.down.sql
 
 ```python
-from pgMigrationMgr import MigrationMgr
+from py_postgres_migrate import MigrationMgr
 
 pg_connection = # Your postgres connection
 migrations_path = # Your migrations path | Default is the project folder ./migrations

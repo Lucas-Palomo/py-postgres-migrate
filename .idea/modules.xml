@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/../pgMigrationMgr/.idea/pgMigrationMgr.iml" filepath="$PROJECT_DIR$/../pgMigrationMgr/.idea/pgMigrationMgr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/py-postgres-migrate.iml" filepath="$PROJECT_DIR$/.idea/py-postgres-migrate.iml" />
     </modules>
   </component>
 </project>
